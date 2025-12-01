@@ -1,12 +1,32 @@
 {
-  "name": "Altan",
-  "short_name": "Altan",
-  "description": "Altan Application",
+  "name": "Nelson-GPT Medical Assistant",
+  "short_name": "Nelson-GPT",
+  "description": "Pediatric medical education chat assistant with clinical calculators",
   "start_url": "/",
   "display": "standalone",
-  "background_color": "#000000",
-  "theme_color": "#000000",
+  "background_color": "#343541",
+  "theme_color": "#10A37F",
+  "orientation": "portrait-primary",
+  "scope": "/",
   "icons": [
+    {
+      "src": "/favicon/android/android-launchericon-72-72.png",
+      "sizes": "72x72",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "/favicon/android/android-launchericon-96-96.png",
+      "sizes": "96x96",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "/favicon/android/android-launchericon-144-144.png",
+      "sizes": "144x144",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
     {
       "src": "/favicon/android/android-launchericon-192-192.png",
       "sizes": "192x192",
@@ -19,5 +39,6 @@
       "type": "image/png",
       "purpose": "any maskable"
     }
-  ]
-} 
+  ],
+  "categories": ["medical", "education", "health"]
+}

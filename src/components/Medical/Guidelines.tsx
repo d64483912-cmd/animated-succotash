@@ -155,7 +155,7 @@ export function Guidelines() {
                 <ul className="text-sm mt-1 space-y-1 ml-4">
                   <li>• Rate: 100-120 per minute (all ages)</li>
                   <li>• Depth: At least 1/3 AP diameter of chest</li>
-                  <li>• Infant (< 1 year): 4 cm (1.5 inches)</li>
+                  <li>• Infant (&lt; 1 year): 4 cm (1.5 inches)</li>
                   <li>• Child (1 year - puberty): 5 cm (2 inches)</li>
                   <li>• Compression-ventilation ratio: 30:2 (single rescuer), 15:2 (2 rescuers)</li>
                 </ul>

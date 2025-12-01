@@ -4,339 +4,282 @@
 
 @layer base {
   :root {
-    --font-sans: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, 'Noto Sans', sans-serif;
-    --font-heading: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, 'Noto Sans', sans-serif;
-    --font-mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', 'Courier New', monospace;
+    /* ChatGPT Brand Colors */
+    --chatgpt-green: 160 62% 42%;
+    --chatgpt-green-hover: 160 62% 38%;
+    --chatgpt-green-light: 160 50% 95%;
     
-    /* Better text rendering */
-    -webkit-font-smoothing: antialiased;
-    -moz-osx-font-smoothing: grayscale;
-    text-rendering: optimizeLegibility;
-    
-    /* Enable font features */
-    font-feature-settings: 'kern' 1, 'liga' 1, 'calt' 1, 'ss01' 1, 'ss02' 1, 'ss03' 1;
-    font-variation-settings: 'slnt' 0, 'wght' 400;
-  }
-  
-  /* Better typography for headings */
-  h1, h2, h3, h4, h5, h6 {
-    font-family: var(--font-heading);
-    font-weight: 700;
-    letter-spacing: -0.025em;
-    line-height: 1.2;
-    color: hsl(var(--foreground));
-    font-variation-settings: 'wght' 700;
-  }
-  
-  h1 { font-size: 2.25rem; line-height: 2.5rem; }
-  h2 { font-size: 1.875rem; line-height: 2.25rem; }
-  h3 { font-size: 1.5rem; line-height: 2rem; }
-  h4 { font-size: 1.25rem; line-height: 1.75rem; }
-  h5 { font-size: 1.125rem; line-height: 1.75rem; }
-  h6 { font-size: 1rem; line-height: 1.5rem; }
-  
-  /* Better body text */
-  body {
-    font-family: var(--font-sans);
-    font-size: 1rem;
-    line-height: 1.5;
-    color: hsl(var(--foreground));
-    font-variation-settings: 'wght' 400;
-  }
-  
-  /* Better code blocks */
-  code {
-    font-family: var(--font-mono);
-    font-size: 0.875rem;
-    background-color: hsl(var(--muted));
-    padding: 0.125rem 0.375rem;
-    border-radius: 0.25rem;
-    border: 1px solid hsl(var(--border));
-  }
-  
-  /* Better links */
-  a {
-    color: hsl(var(--primary));
-    text-decoration: none;
-    transition: all 0.2s ease;
-  }
-  
-  /* Better lists */
-  ul, ol {
-    margin-top: 1rem;
-    margin-bottom: 1rem;
-    padding-left: 1.5rem;
-  }
-  
-  ul {
-    list-style-type: disc;
-  }
-  
-  ol {
-    list-style-type: decimal;
-  }
-  
-  li {
-    margin-top: 0.375rem;
-    margin-bottom: 0.375rem;
-  }
-  
-  /* Better blockquotes */
-  blockquote {
-    border-left: 4px solid hsl(var(--border));
-    padding-left: 1rem;
-    font-style: italic;
-    margin-top: 1rem;
-    margin-bottom: 1rem;
-    color: hsl(var(--muted-foreground));
-  }
-  
-  /* Better hr */
-  hr {
-    margin-top: 2rem;
-    margin-bottom: 2rem;
-    border-color: hsla(var(--border) / 0.3);
-    border-style: solid;
-    border-width: 1px 0 0 0;
-  }
-  :root {
-    --font-sans: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, 'Noto Sans', sans-serif;
-    --font-heading: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, 'Noto Sans', sans-serif;
-    --font-mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', 'Courier New', monospace;
-    
-    /* Better text rendering */
-    -webkit-font-smoothing: antialiased;
-    -moz-osx-font-smoothing: grayscale;
-    text-rendering: optimizeLegibility;
-    
-    /* Enable font features */
-    font-feature-settings: 'kern' 1, 'liga' 1, 'calt' 1, 'ss01' 1, 'ss02' 1, 'ss03' 1;
-    font-variation-settings: 'slnt' 0, 'wght' 400;
-  }
-  
-  /* Better typography for headings */
-  h1, h2, h3, h4, h5, h6 {
-    font-family: var(--font-heading);
-    font-weight: 700;
-    letter-spacing: -0.025em;
-    line-height: 1.2;
-    color: hsl(var(--foreground));
-    font-variation-settings: 'wght' 700;
-  }
-  
-  h1 { font-size: 2.25rem; line-height: 1.2; }
-  @media (min-width: 768px) { h1 { font-size: 3rem; } }
-  @media (min-width: 1024px) { h1 { font-size: 3.75rem; } }
-  
-  h2 { font-size: 1.875rem; line-height: 1.2; }
-  @media (min-width: 768px) { h2 { font-size: 2.25rem; } }
-  
-  h3 { font-size: 1.5rem; line-height: 1.2; }
-  @media (min-width: 768px) { h3 { font-size: 1.875rem; } }
-  
-  h4 { font-size: 1.25rem; line-height: 1.2; }
-  @media (min-width: 768px) { h4 { font-size: 1.5rem; } }
-  
-  h5 { font-size: 1.125rem; line-height: 1.2; }
-  @media (min-width: 768px) { h5 { font-size: 1.25rem; } }
-  
-  h6 { font-size: 1rem; line-height: 1.2; }
-  @media (min-width: 768px) { h6 { font-size: 1.125rem; } }
-  
-  /* Better body text */
-  body {
-    @apply font-sans text-base leading-relaxed text-foreground;
-    font-variation-settings: 'wght' 400;
-  }
-  
-  /* Better code blocks */
-  code {
-    font-family: var(--font-mono);
-    font-size: 0.875rem;
-    background-color: hsl(var(--muted));
-    padding: 0.125rem 0.5rem;
-    border-radius: 0.25rem;
-    border: 1px solid hsl(var(--border));
-  }
-  
-  /* Better links */
-  a {
-    color: hsl(var(--primary));
-    text-decoration: none;
-    transition: color 0.2s ease;
-  }
-  
-  /* Better lists */
-  ul, ol {
-    margin-top: 1rem;
-    margin-bottom: 1rem;
-    padding-left: 1.5rem;
-  }
-  
-  ul {
-    list-style-type: disc;
-  }
-  
-  ol {
-    list-style-type: decimal;
-  }
-  
-  li {
-    margin-top: 0.375rem;
-    margin-bottom: 0.375rem;
-  }
-  
-  /* Better blockquotes */
-  blockquote {
-    border-left: 4px solid hsl(var(--border));
-    padding-left: 1rem;
-    font-style: italic;
-    margin-top: 1rem;
-    margin-bottom: 1rem;
-    color: hsl(var(--muted-foreground));
-  }
-  
-  /* Better hr */
-  hr {
-    margin-top: 2rem;
-    margin-bottom: 2rem;
-    border-color: hsla(var(--border) / 0.3);
-    border-style: solid;
-    border-width: 1px 0 0 0;
-  }
-  :root {
+    /* Light Mode Colors (ChatGPT exact palette) */
     --background: 0 0% 100%;
-    --foreground: 222.2 84% 4.9%;
-
+    --foreground: 0 0% 13%;
+    
+    /* Sidebar - Dark gray */
+    --sidebar-background: 0 0% 13%;
+    --sidebar-foreground: 0 0% 100%;
+    --sidebar-hover: 0 0% 100% / 0.05;
+    --sidebar-active: 0 0% 100% / 0.1;
+    
+    /* Chat area backgrounds */
+    --chat-user-bg: 0 0% 97%;
+    --chat-assistant-bg: 0 0% 100%;
+    
+    /* UI Elements */
+    --border: 0 0% 89%;
+    --input: 0 0% 89%;
+    --ring: 160 62% 42%;
+    
     --card: 0 0% 100%;
-    --card-foreground: 222.2 84% 4.9%;
-
+    --card-foreground: 0 0% 13%;
+    
     --popover: 0 0% 100%;
-    --popover-foreground: 222.2 84% 4.9%;
-
-    --primary: 222.2 47.4% 11.2%;
-    --primary-foreground: 210 40% 98%;
-
-    --secondary: 210 40% 96.1%;
-    --secondary-foreground: 222.2 47.4% 11.2%;
-
-    --muted: 210 40% 96.1%;
-    --muted-foreground: 215.4 16.3% 46.9%;
-
-    --accent: 210 40% 96.1%;
-    --accent-foreground: 222.2 47.4% 11.2%;
-
-    --destructive: 0 84.2% 60.2%;
-    --destructive-foreground: 210 40% 98%;
-
-    --border: 214.3 31.8% 91.4%;
-    --input: 214.3 31.8% 91.4%;
-    --ring: 222.2 84% 4.9%;
-
+    --popover-foreground: 0 0% 13%;
+    
+    --primary: 160 62% 42%;
+    --primary-foreground: 0 0% 100%;
+    
+    --secondary: 0 0% 96%;
+    --secondary-foreground: 0 0% 13%;
+    
+    --muted: 0 0% 96%;
+    --muted-foreground: 0 0% 45%;
+    
+    --accent: 0 0% 96%;
+    --accent-foreground: 0 0% 13%;
+    
+    --destructive: 0 84% 60%;
+    --destructive-foreground: 0 0% 98%;
+    
+    /* Medical accent color */
+    --medical-blue: 210 100% 50%;
+    --medical-blue-light: 210 100% 95%;
+    
     --radius: 0.5rem;
-
-    --sidebar-background: 0 0% 98%;
-
-    --sidebar-foreground: 240 5.3% 26.1%;
-
-    --sidebar-primary: 240 5.9% 10%;
-
-    --sidebar-primary-foreground: 0 0% 98%;
-
-    --sidebar-accent: 240 4.8% 95.9%;
-
-    --sidebar-accent-foreground: 240 5.9% 10%;
-
-    --sidebar-border: 220 13% 91%;
-
-    --sidebar-ring: 217.2 91.2% 59.8%;
+    
+    /* Typography */
+    --font-sans: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif;
+    --font-mono: 'Söhne Mono', Monaco, 'Andale Mono', 'Ubuntu Mono', monospace;
   }
 
   .dark {
-    --background: 222.2 84% 4.9%;
-    --foreground: 210 40% 98%;
-
-    --card: 222.2 84% 4.9%;
-    --card-foreground: 210 40% 98%;
-
-    --popover: 222.2 84% 4.9%;
-    --popover-foreground: 210 40% 98%;
-
-    --primary: 210 40% 98%;
-    --primary-foreground: 222.2 47.4% 11.2%;
-
-    --secondary: 217.2 32.6% 17.5%;
-    --secondary-foreground: 210 40% 98%;
-
-    --muted: 217.2 32.6% 17.5%;
-    --muted-foreground: 215 20.2% 65.1%;
-
-    --accent: 217.2 32.6% 17.5%;
-    --accent-foreground: 210 40% 98%;
-
-    --destructive: 0 62.8% 30.6%;
-    --destructive-foreground: 210 40% 98%;
-
-    --border: 217.2 32.6% 17.5%;
-    --input: 217.2 32.6% 17.5%;
-    --ring: 212.7 26.8% 83.9%;
-    --sidebar-background: 240 5.9% 10%;
-    --sidebar-foreground: 240 4.8% 95.9%;
-    --sidebar-primary: 224.3 76.3% 48%;
-    --sidebar-primary-foreground: 0 0% 100%;
-    --sidebar-accent: 240 3.7% 15.9%;
-    --sidebar-accent-foreground: 240 4.8% 95.9%;
-    --sidebar-border: 240 3.7% 15.9%;
-    --sidebar-ring: 217.2 91.2% 59.8%;
+    /* Dark Mode Colors (ChatGPT exact palette) */
+    --background: 0 0% 13%;
+    --foreground: 0 0% 98%;
+    
+    /* Sidebar - Darker gray */
+    --sidebar-background: 0 0% 8%;
+    --sidebar-foreground: 0 0% 88%;
+    --sidebar-hover: 0 0% 100% / 0.05;
+    --sidebar-active: 0 0% 100% / 0.1;
+    
+    /* Chat area backgrounds */
+    --chat-user-bg: 0 0% 21%;
+    --chat-assistant-bg: 0 0% 27%;
+    
+    /* UI Elements */
+    --border: 0 0% 27%;
+    --input: 0 0% 27%;
+    --ring: 160 62% 42%;
+    
+    --card: 0 0% 13%;
+    --card-foreground: 0 0% 98%;
+    
+    --popover: 0 0% 13%;
+    --popover-foreground: 0 0% 98%;
+    
+    --primary: 160 62% 42%;
+    --primary-foreground: 0 0% 100%;
+    
+    --secondary: 0 0% 17%;
+    --secondary-foreground: 0 0% 98%;
+    
+    --muted: 0 0% 17%;
+    --muted-foreground: 0 0% 65%;
+    
+    --accent: 0 0% 17%;
+    --accent-foreground: 0 0% 98%;
+    
+    --destructive: 0 63% 31%;
+    --destructive-foreground: 0 0% 98%;
+    
+    /* Medical accent color */
+    --medical-blue: 210 100% 60%;
+    --medical-blue-light: 210 100% 15%;
   }
 }
 
 @layer base {
   * {
-    border-color: hsl(var(--border));
+    @apply border-border;
   }
 
   body {
-    background-color: hsl(var(--background));
-    color: hsl(var(--foreground));
+    @apply bg-background text-foreground;
+    font-family: var(--font-sans);
     -webkit-font-smoothing: antialiased;
     -moz-osx-font-smoothing: grayscale;
   }
   
   /* Better selection */
   ::selection {
-    background-color: hsla(var(--primary) / 0.2);
-    color: hsl(var(--foreground));
+    @apply bg-primary/20;
   }
   
-  /* Better focus states */
+  /* Better focus states - 4px offset for accessibility */
   :focus-visible {
-    outline: 2px solid hsl(var(--ring));
-    outline-offset: 2px;
-    border-radius: 0.125rem;
+    @apply outline-2 outline-ring outline-offset-4 rounded-sm;
   }
   
-  /* Better scrollbar */
+  /* Custom scrollbar */
   ::-webkit-scrollbar {
-    width: 0.5rem;
-    height: 0.5rem;
+    @apply w-2 h-2;
   }
   
   ::-webkit-scrollbar-track {
-    background-color: hsl(var(--background));
+    @apply bg-background;
   }
   
   ::-webkit-scrollbar-thumb {
-    background-color: hsl(var(--border));
-    border-radius: 9999px;
+    @apply bg-border rounded-full;
   }
   
   ::-webkit-scrollbar-thumb:hover {
-    background-color: hsla(var(--border) / 0.8);
+    @apply bg-border/80;
   }
   
-  /* Smooth scrolling */
-  html {
-    scroll-behavior: smooth;
+  /* Smooth scrolling with reduced motion support */
+  @media (prefers-reduced-motion: no-preference) {
+    html {
+      scroll-behavior: smooth;
+    }
   }
+  
+  /* Reduced motion */
+  @media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+      animation-duration: 0.01ms !important;
+      animation-iteration-count: 1 !important;
+      transition-duration: 0.01ms !important;
+      scroll-behavior: auto !important;
+    }
+  }
+}
+
+/* Custom animations for ChatGPT-style effects */
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(12px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes slideInLeft {
+  from {
+    transform: translateX(-100%);
+  }
+  to {
+    transform: translateX(0);
+  }
+}
+
+@keyframes slideOutLeft {
+  from {
+    transform: translateX(0);
+  }
+  to {
+    transform: translateX(-100%);
+  }
+}
+
+@keyframes shimmer {
+  0% {
+    background-position: -1000px 0;
+  }
+  100% {
+    background-position: 1000px 0;
+  }
+}
+
+@keyframes blink {
+  0%, 100% {
+    opacity: 1;
+  }
+  50% {
+    opacity: 0;
+  }
+}
+
+.animate-fade-in-up {
+  animation: fadeInUp 150ms cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.animate-slide-in-left {
+  animation: slideInLeft 200ms cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.animate-slide-out-left {
+  animation: slideOutLeft 200ms cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.animate-shimmer {
+  animation: shimmer 2s linear infinite;
+  background: linear-gradient(
+    to right,
+    transparent 0%,
+    rgba(255, 255, 255, 0.1) 50%,
+    transparent 100%
+  );
+  background-size: 1000px 100%;
+}
+
+.animate-blink {
+  animation: blink 1s step-end infinite;
+}
+
+/* Markdown styling */
+.prose {
+  @apply max-w-none text-foreground;
+}
+
+.prose pre {
+  @apply bg-muted rounded-lg p-4 overflow-x-auto;
+}
+
+.prose code {
+  @apply bg-muted text-foreground px-1.5 py-0.5 rounded text-sm font-mono;
+  font-size: 0.875em;
+}
+
+.prose pre code {
+  @apply bg-transparent p-0;
+}
+
+.prose a {
+  @apply text-primary underline underline-offset-4 transition-colors;
+}
+
+.prose a:hover {
+  @apply text-primary/80;
+}
+
+/* Code block syntax highlighting */
+.code-block {
+  @apply relative rounded-lg overflow-hidden;
+}
+
+.code-block-header {
+  @apply flex items-center justify-between px-4 py-2 bg-muted border-b border-border;
+}
+
+.code-block-language {
+  @apply text-xs font-mono text-muted-foreground uppercase;
+}
+
+.copy-button {
+  @apply text-xs text-muted-foreground hover:text-foreground transition-colors;
 }
